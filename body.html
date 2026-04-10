@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Control Flow</h1>
+<h2>The switch Statement</h2>
+
+<p id="demo"></p>
+
+<script>
+let month;
+let date = new Date().getMonth();
+ 
+switch (date) {
+  case 0:
+    month = "january";
+    break;
+  case 1:
+    month = "feburary";
+    break;
+  case 2:
+    month = "march";
+    break;
+  case 3:
+    month = "april";
+    break;
+  case 4:
+    month = "may";
+    break;
+  case 5:
+    month = "june";
+    break;
+  case  6:
+    month = "july";
+}
+
+document.getElementById("demo").innerHTML = "Today is " + month;
+</script>
+
+</body>
+</html>
